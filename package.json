@@ -1,0 +1,29 @@
+{
+  "name": "defi-launch-radar",
+  "version": "1.0.0",
+  "description": "Price the DeFi protocols that have no token yet: a fitted FDV/TVL curve, launch odds and farm economics, rendered as one static page.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node src/cli.ts --input examples/snapshot.json --out dist",
+    "test": "node --test"
+  },
+  "keywords": [
+    "defi",
+    "defillama",
+    "token-launch",
+    "airdrop",
+    "valuation",
+    "static-site"
+  ],
+  "files": [
+    "src",
+    "web",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ]
+}
